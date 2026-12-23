@@ -266,6 +266,7 @@ Vendors that can provide purchased or licensed data for a variety of uses.
 - [BatchData](https://batchdata.io) - U.S. property and parcel data (ownership, assessor, sales, mortgage, permits) by API, bulk files or MCP. License: Proprietary. Geographic Coverage: United States.
 - [CoStar](https://www.costar.com/) - A commercial real estate information and analytics provider serving the UK, US, and Canada.
 - [EarthDefine](http://www.earthdefine.com/) - Using AI to transform earth sensor data into consumable geospatial information products including high resolution land cover classifications and building footprints.
+- [Cellect Data](https://www.cellect.ai/data) - Municipal property tax rates, rents, multifamily permits, and extracted zoning limits (height, stories, FAR, density, parking) as web tables, JSON, and MCP, with no account or key. Zoning coverage is partial and varies by state. License: CC-BY-4.0. Geographic Coverage: United States. Provider: Cellect.
 
 ### Resilience and Natural Hazards
 
